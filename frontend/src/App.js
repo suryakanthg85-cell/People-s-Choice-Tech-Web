@@ -17,6 +17,10 @@ import Resources from "@/pages/Resources";
 import Careers from "@/pages/Careers";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/NotFound";
+import { COMPANY } from "@/lib/data";
+
+// Keep the contact email consistent anywhere the shared company details are used.
+COMPANY.email = "hello@peopleschoice.space";
 
 function App() {
   return (
