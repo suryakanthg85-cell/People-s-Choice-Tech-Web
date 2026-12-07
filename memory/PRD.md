@@ -11,7 +11,7 @@ TCS, Cognizant, Capgemini.
   purple, orange).
 - Dark/light toggle NOT required.
 - Email integration via Gmail/Resend for form submissions.
-- Real contact info: hello@peopleschoice.tech · +91 8275439584 · Hinjewadi, Pune HQ.
+- Real contact info: hello@peopleschoice.space · +91 8275439584 · Hinjewadi, Pune HQ.
 - Offices in Nashik, Ahmednagar, Bengaluru, NYC, London, Singapore.
 
 ## Architecture

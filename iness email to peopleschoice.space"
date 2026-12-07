@@ -1,0 +1,84 @@
+[1mdiff --git a/api/index.py b/api/index.py[m
+[1mindex fb4192c..9d695cc 100644[m
+[1m--- a/api/index.py[m
+[1m+++ b/api/index.py[m
+[36m@@ -63,7 +63,7 @@[m [mNOTIFY_EMAILS = [[m
+     x.strip()[m
+     for x in os.getenv([m
+         "NOTIFY_EMAILS",[m
+[31m-        "hello@peopleschoice.tech"[m
+[32m+[m[32m        "hello@peopleschoice.space"[m
+     ).split(",")[m
+     if x.strip()[m
+ ][m
+[1mdiff --git a/backend/.env b/backend/.env[m
+[1mindex 1c7d2ec..b9e9a1c 100644[m
+[1m--- a/backend/.env[m
+[1m+++ b/backend/.env[m
+[36m@@ -3,11 +3,11 @@[m [mDB_NAME=peopleschoice[m
+ [m
+ SMTP_HOST=smtp.gmail.com[m
+ SMTP_PORT=587[m
+[31m-SMTP_USER=hello@peopleschoice.tech[m
+[32m+[m[32mSMTP_USER=hello@peopleschoice.space[m
+ SMTP_PASS=nwidqelwbqfucnzf[m
+ [m
+ FROM_NAME=People's Choice Tech[m
+[31m-EMAIL_FROM=People's Choice Tech <hello@peopleschoice.tech>[m
+[32m+[m[32mEMAIL_FROM=People's Choice Tech <hello@peopleschoice.space>[m
+ [m
+[31m-NOTIFY_EMAILS=hello@peopleschoice.tech,gopal@peopleschoice.tech[m
+[32m+[m[32mNOTIFY_EMAILS=hello@peopleschoice.space,gopal@peopleschoice.tech[m
+ CORS_ORIGINS=https://peopleschoice.tech,https://www.peopleschoice.tech[m
+[1mdiff --git a/backend/server.py b/backend/server.py[m
+[1mindex 26fce3d..1d751e9 100644[m
+[1m--- a/backend/server.py[m
+[1m+++ b/backend/server.py[m
+[36m@@ -31,7 +31,7 @@[m [mNOTIFY_EMAILS = [[m
+     e.strip()[m
+     for e in os.environ.get([m
+         "NOTIFY_EMAILS",[m
+[31m-        os.environ.get("ADMIN_EMAIL", "hello@peopleschoice.tech"),[m
+[32m+[m[32m        os.environ.get("ADMIN_EMAIL", "hello@peopleschoice.space"),[m
+     ).split(",")[m
+     if e.strip()[m
+ ][m
+[1mdiff --git a/frontend/src/components/site/SEO.jsx b/frontend/src/components/site/SEO.jsx[m
+[1mindex da37565..64ef035 100644[m
+[1m--- a/frontend/src/components/site/SEO.jsx[m
+[1m+++ b/frontend/src/components/site/SEO.jsx[m
+[36m@@ -7,7 +7,7 @@[m [mconst COMPANY = {[m
+   url: "https://peopleschoice.tech",[m
+   logo: "https://peopleschoice.tech/logo.png",[m
+   image: "https://peopleschoice.tech/images/og-image-1200x630.png",[m
+[31m-  email: "hello@peopleschoice.tech",[m
+[32m+[m[32m  email: "hello@peopleschoice.space",[m
+   phone: "+91-9604335705",[m
+   description:[m
+     "People's Choice Tech helps startups and enterprises build AI solutions, SaaS products, websites, mobile apps, ERP, CRM, cloud platforms, DevOps, and dedicated development teams worldwide.",[m
+[1mdiff --git a/frontend/src/lib/data.js b/frontend/src/lib/data.js[m
+[1mindex 5324fa9..86282ad 100755[m
+[1m--- a/frontend/src/lib/data.js[m
+[1m+++ b/frontend/src/lib/data.js[m
+[36m@@ -5,7 +5,7 @@[m [mexport const COMPANY = {[m
+   name: "People's Choice Tech",[m
+   short: "PCT",[m
+   tagline: "Build, Scale & Transform with AI-Powered Technology Solutions",[m
+[31m-  email: "hello@peopleschoice.tech",[m
+[32m+[m[32m  email: "hello@peopleschoice.space",[m
+   phone: "+91 9604335705",[m
+   hq: "Hinjewadi Phase 1, Pune, Maharashtra, India",[m
+   offices: [[m
+[1mdiff --git a/memory/PRD.md b/memory/PRD.md[m
+[1mindex d193c77..6492723 100644[m
+[1m--- a/memory/PRD.md[m
+[1m+++ b/memory/PRD.md[m
+[36m@@ -11,7 +11,7 @@[m [mTCS, Cognizant, Capgemini.[m
+   purple, orange).[m
+ - Dark/light toggle NOT required.[m
+ - Email integration via Gmail/Resend for form submissions.[m
+[31m-- Real contact info: hello@peopleschoice.tech · +91 8275439584 · Hinjewadi, Pune HQ.[m
+[32m+[m[32m- Real contact info: hello@peopleschoice.space · +91 8275439584 · Hinjewadi, Pune HQ.[m
+ - Offices in Nashik, Ahmednagar, Bengaluru, NYC, London, Singapore.[m
+ [m
+ ## Architecture[m

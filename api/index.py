@@ -63,7 +63,7 @@ NOTIFY_EMAILS = [
     x.strip()
     for x in os.getenv(
         "NOTIFY_EMAILS",
-        "hello@peopleschoice.tech"
+        "hello@peopleschoice.space"
     ).split(",")
     if x.strip()
 ]

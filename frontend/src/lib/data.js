@@ -5,7 +5,7 @@ export const COMPANY = {
   name: "People's Choice Tech",
   short: "PCT",
   tagline: "Build, Scale & Transform with AI-Powered Technology Solutions",
-  email: "hello@peopleschoice.tech",
+  email: "hello@peopleschoice.space",
   phone: "+91 9604335705",
   hq: "Hinjewadi Phase 1, Pune, Maharashtra, India",
   offices: [

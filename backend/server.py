@@ -31,7 +31,7 @@ NOTIFY_EMAILS = [
     e.strip()
     for e in os.environ.get(
         "NOTIFY_EMAILS",
-        os.environ.get("ADMIN_EMAIL", "hello@peopleschoice.tech"),
+        os.environ.get("ADMIN_EMAIL", "hello@peopleschoice.space"),
     ).split(",")
     if e.strip()
 ]
